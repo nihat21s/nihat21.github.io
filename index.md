@@ -17,12 +17,12 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 | Lab | Topic | What I built | Code |
 |:---:|-------|--------------|:----:|
-| 1 | Git Introduction | My first repository, commits and pushes | [view](https://github.com/nihat21s/nihat21s.github.io/tree/main/labs/lab01-git-introduction) |
-| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/nihat21s/nihat21s.github.io/tree/main/labs/lab03-complexity-analysis) |
-| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/nihat21s/nihat21s.github.io/tree/main/labs/lab05-linked-list) |
-| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/nihat21s/nihat21s.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
-| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/nihat21s/nihat21s.github.io/tree/main/labs/lab07-stacks-queues) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/nihat21s/nihat21s.github.io/tree/main/labs/lab09-sorting) |
+| 1 | Git Introduction | My first repository, commits and pushes | [view]([https://github.com/nihat21s/nihat21s.github.io/tree/main/labs/lab01-git-introduction](https://github.com/nihat21s/nihat21.github.io/tree/main/data-structures-and-algorithms-c-lab-1-review-nihat21s-main/data-structures-and-algorithms-c-lab-1-review-nihat21s-main)) |
+| 3 | Complexity Analysis | Measured O(n), O(n²), O(log n) algorithms | [view](https://github.com/nihat21s/nihat21.github.io/tree/main/data-structures-and-algorithms-c-lab-3-complexity-analysis-nihat21s-main/data-structures-and-algorithms-c-lab-3-complexity-analysis-nihat21s-main) |
+| 5 | Linked List | Singly linked list: inserts, delete, deep copy | [view](https://github.com/nihat21s/nihat21.github.io/tree/main/data-structures-and-algorithms-c-lab-5-linked-list-nihat21s-main/data-structures-and-algorithms-c-lab-5-linked-list-nihat21s-main) |
+| 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/nihat21s/nihat21.github.io/tree/main/data-structures-and-algorithms-c-lab-6-array-ll-recursion-nihat21s-main/data-structures-and-algorithms-c-lab-6-array-ll-recursion-nihat21s-main) |
+| 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/nihat21s/nihat21.github.io/tree/main/data-structures-and-algorithms-c-lab-7-stacks-and-queues-nihat21s-main/data-structures-and-algorithms-c-lab-7-stacks-and-queues-nihat21s-main) |
+| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/nihat21s/nihat21.github.io/tree/main/data-structures-and-algorithms-c-lab-9-sorting-nihat21s-main/data-structures-and-algorithms-c-lab-9-sorting-nihat21s-main) |
 
 
 
